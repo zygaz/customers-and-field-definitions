@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: piano_db
+      POSTGRES_USER: piano_user
+      POSTGRES_PASSWORD: piano_password
+    ports:
+      - "5432:5432"
